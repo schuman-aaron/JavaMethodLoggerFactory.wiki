@@ -1,0 +1,1 @@
+![UML Diagram](https://github.com/schuman-aaron/RepositoryDiagrams/blob/master/Java%20Method%20Logger%20Factory/Java%20Method%20Logger%20Factory-UML%20Diagram.jpg)
